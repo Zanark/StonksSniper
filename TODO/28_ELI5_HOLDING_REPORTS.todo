@@ -1,7 +1,7 @@
 # SS-28 - ELI5 visual holding reports and reusable agent skill
 Workstream ID: SS-28
-GitHub issue: BLOCKED - active Enterprise Managed User cannot create this issue
-Status: IN_PROGRESS
+GitHub issue: https://github.com/Zanark/StonksSniper/issues/28
+Status: DONE
 Milestone: M2
 Dependencies: SS-23
 
@@ -18,8 +18,8 @@ the user's holdings, reports, screenshots or downloaded observations.
 - [x] Mirror generic skill/template and usage runbook in the skill library.
 - [x] Check report structure, diagrams, preserved evidence and browser behaviour.
 - [x] Prepare isolated public-safe commit scope in both repos.
-- [ ] Push both scoped commits using an authorised repository identity.
-- [ ] Reconcile issue and Project status, disclosing any permission blocker.
+- [x] Push both scoped commits using an authorised repository identity.
+- [x] Reconcile issue and Project status, disclosing any permission blocker.
 
 ## Acceptance criteria
 - ELI5 is first, open by default and collapsible.
@@ -43,12 +43,21 @@ the user's holdings, reports, screenshots or downloaded observations.
   diagram captures reviewed after a software-rendering fallback; a DOM-only
   success with blank GPU captures was not accepted as visual evidence.
 - Skill/template mirrors match byte-for-byte; library validator passed 31 skills.
-- Project 14 API access currently blocked: active GitHub token lacks read:project.
-- Issue creation is denied to the active Enterprise Managed User; both repository
-  push dry-runs returned403. No auth scopes, credentials or policies were changed.
-- Publication remains pending authorised GitHub access. No private holding data
-  or reports are staged for publication.
+- Initial ambient-account attempts lacked Project scope and denied issue/push
+  access. The existing documented credential runner verifies Zanark; tracking
+  preview and both per-command HTTPS push dry-runs then passed. No shared auth,
+  token values, credential sources or permissions were changed.
+- Published source a0142d8df94d3fc2b5c76538a8fdcefa61a3bd17 and library
+  054f1e2da8aa02136be43bb5a5b64e5843b9e6ba on their public main branches.
+  Exact remote refs and skill/template/guide or catalogue blobs matched.
+  Private holding data and reports are excluded from both committed scopes.
+- Issue 28 and original Project 14 item PVTI_lAHOAe2wCs4BrLTxzhOBryI
+  registered and read back with a durable backlink. Final DONE transition
+  uses the same identities through the existing synchronizer.
 
 ## Completion log
 - 2026-12-03: User requests ELI5-first collapsible visual reports, separate
   detailed English, and a published reusable skill in both repositories.
+- 2026-12-03: Published both generic workflows with independent exact-blob
+  readback; existing approved credential runner resolved ambient-account
+  denial without shared authentication changes. Private reports remain local.

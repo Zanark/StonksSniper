@@ -327,6 +327,18 @@
         "state_reason": "completed",
         "project_status": "Done"
       }
+    },
+    "SS-28": {
+      "issue_url": "https://github.com/Zanark/StonksSniper/issues/28",
+      "issue_number": 28,
+      "item_id": "PVTI_lAHOAe2wCs4BrLTxzhOBryI",
+      "baseline": {
+        "body_sha256": "f9e5c3393b90aaf30bf5d9b0832537af11909d5865c488bf0a1ab62ddf8350cd",
+        "title": "SS-28 - ELI5 visual holding reports and reusable agent skill",
+        "issue_state": "closed",
+        "state_reason": "completed",
+        "project_status": "Done"
+      }
     }
   }
 }

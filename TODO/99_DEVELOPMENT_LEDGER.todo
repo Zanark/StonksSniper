@@ -415,3 +415,12 @@ Keep a concise causal engineering record; this ledger is not a feature issue.
   Issue creation denied to active EMU; Project scope absent; both push dry-runs
   returned 403. No permission/security change, real order or release publication.
   Tutorial/runtime work and unrelated skill-library changes are excluded.
+  Follow-up: the existing documented credential runner verifies Zanark and
+  passes tracking preview plus actual HTTPS push dry-runs for both repositories.
+  The ambient-account failure did not require a credential, permission or shared
+  sign-in change. Publication/tracking completion is recorded in SS-28.
+  Published source a0142d8 and library 054f1e2; exact public branch refs and
+  skill/template/documentation blobs independently match committed source.
+  SS-28 closes on its original issue 28 and containing Project 14 item; the
+  public skill is instructions/scaffolding, not an embedded report runtime.
+  Private reports/data remain local, and all unrelated dirty work is preserved.
