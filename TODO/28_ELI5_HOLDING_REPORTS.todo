@@ -1,0 +1,54 @@
+# SS-28 - ELI5 visual holding reports and reusable agent skill
+Workstream ID: SS-28
+GitHub issue: BLOCKED - active Enterprise Managed User cannot create this issue
+Status: IN_PROGRESS
+Milestone: M2
+Dependencies: SS-23
+
+## Purpose
+Explain already-invested capital using private diagram-rich ELI5 HTML reports,
+with separately collapsed complete English detail and conditional next actions.
+Publish the generic workflow and scaffold here and in the skill library, never
+the user's holdings, reports, screenshots or downloaded observations.
+
+## Tasks
+- [x] Author the agent reporting skill and reusable offline HTML scaffold.
+- [x] Document prerequisites, causal simulations and invested-capital boundaries.
+- [x] Update requested private reports without publishing their contents.
+- [x] Mirror generic skill/template and usage runbook in the skill library.
+- [x] Check report structure, diagrams, preserved evidence and browser behaviour.
+- [x] Prepare isolated public-safe commit scope in both repos.
+- [ ] Push both scoped commits using an authorised repository identity.
+- [ ] Reconcile issue and Project status, disclosing any permission blocker.
+
+## Acceptance criteria
+- ELI5 is first, open by default and collapsible.
+- Complete detailed English is independently collapsible and initially closed.
+- Critical data-date/freshness warnings remain visible outside both sections.
+- Eight or more useful labelled diagrams explain distinct decisions/concepts.
+- Already-held units and cost are distinct from cash-start research capital.
+- Conditional keep/trim/sell/add guidance includes uncertainty and missing inputs.
+- Actual losses, no trades, drawdowns and provider gaps stay visible.
+- Reports need no remote assets/scripts; all original local evidence is retained.
+- Generic repository/library documentation is usable by another agent.
+- Existing tutorial changes/releases and other library work remain untouched.
+
+## Completion evidence
+- Generic skill, ten-diagram scaffold and holding-report guide authored.
+- Both private reports have ten diagrams, ELI5/open and detailed/closed,
+  visible freshness warnings, first-use word explanations and complete glossaries.
+  Complete original detailed bodies retained; originals archived privately.
+- Embedded Chromium checks passed keyboard Space/Enter, independent disclosures,
+  local images and 390px mobile layout without page overflow. Actual painted
+  diagram captures reviewed after a software-rendering fallback; a DOM-only
+  success with blank GPU captures was not accepted as visual evidence.
+- Skill/template mirrors match byte-for-byte; library validator passed 31 skills.
+- Project 14 API access currently blocked: active GitHub token lacks read:project.
+- Issue creation is denied to the active Enterprise Managed User; both repository
+  push dry-runs returned403. No auth scopes, credentials or policies were changed.
+- Publication remains pending authorised GitHub access. No private holding data
+  or reports are staged for publication.
+
+## Completion log
+- 2026-12-03: User requests ELI5-first collapsible visual reports, separate
+  detailed English, and a published reusable skill in both repositories.

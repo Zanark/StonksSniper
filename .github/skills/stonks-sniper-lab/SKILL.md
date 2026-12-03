@@ -356,6 +356,12 @@ commands remain the supported reproducible algorithm interface.
 
 ## Deliver an honest, useful result
 
+For an existing-holding review or an ELI5 visual report, also read the companion
+`stonks-sniper-report` skill under `.github\skills` in this checkout. It defines
+the open simple explanation, separately collapsed complete detail, diagram
+coverage and conditional guidance for invested capital, without claiming that
+cash-start backtests reconstruct a carried holding.
+
 Keep the handoff readable to a beginner:
 
 1. State the tested question, exact hypothesis, capital, actual stock/dates and costs.

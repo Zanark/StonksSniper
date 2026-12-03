@@ -399,3 +399,19 @@ Keep a concise causal engineering record; this ledger is not a feature issue.
   No gallery recapture, market retrieval, user-window control or restart.
   GitHub favicon/pinned-shortcut caches and normal shell/DPI remain outside
   the verified native-icon/asset result; no human-approval claim.
+
+- 2026-12-03: SS-28 adds a reusable ELI5 holding-review skill and offline
+  ten-diagram scaffold, with a matching skill-library copy and runbook.
+  Simple explanation opens first and is collapsible; complete detailed English
+  is separate and initially closed. Critical freshness warnings remain visible.
+  First-use jargon explanations and word helpers are mandatory, not external
+  lookups or acronym expansions alone. Existing holdings/new cash/backtests and
+  scenarios/forecasts remain distinct; conditional actions do not promise recovery.
+  Private reports retain their original detailed bodies, observations and images.
+  Embedded Chromium checks verify Space/Enter, independent toggles, image loading
+  and 390px layout. Initial GPU screenshots were blank despite passing DOM checks;
+  software-rendered captures and pixel checks supplied actual visual evidence.
+  Library validator passed 31 definitions; generic mirrors have matching hashes.
+  Issue creation denied to active EMU; Project scope absent; both push dry-runs
+  returned 403. No permission/security change, real order or release publication.
+  Tutorial/runtime work and unrelated skill-library changes are excluded.

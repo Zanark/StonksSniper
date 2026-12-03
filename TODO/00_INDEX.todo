@@ -103,3 +103,10 @@ release on 2026-11-11; publication does not complete the remaining roadmap.
 Read each workstream for current status and its verified completion evidence.
 Human acceptance and publication are separate from technical completion.
 See 99_DEVELOPMENT_LEDGER.todo for the causal development record.
+
+## ELI5 reporting workstream
+
+SS-28  28_ELI5_HOLDING_REPORTS.todo          M2 reusable visual holding reports
+Generic skill/template and private report format completed; GitHub issue,
+Project registration and push are blocked by the active account's permissions.
+No personal financial report or downloaded data belongs in this register.

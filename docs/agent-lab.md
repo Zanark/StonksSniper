@@ -10,6 +10,12 @@ rules, receipts, costs, dated explanations, holdouts and honest profit/loss repo
 Copilot CLI discovers repository skills under `.github/skills`; other agents
 can read the same Markdown and invoke the Python module.
 
+For existing holdings, use the companion
+[ELI5 reporting skill](../.github/skills/stonks-sniper-report/SKILL.md) and
+[holding-report guide](holding-reports.md): diagram-rich simple explanations
+open by default, full detailed English separately collapsed, and conditional
+keep/sell/add guidance that does not confuse cash-start tests with carried units.
+
 ## Interface
 
 | Command | Contract |
