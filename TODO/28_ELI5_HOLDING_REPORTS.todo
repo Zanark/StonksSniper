@@ -23,8 +23,10 @@ the user's holdings, reports, screenshots or downloaded observations.
 
 ## Acceptance criteria
 - ELI5 is first, open by default and collapsible.
-- Complete detailed English is independently collapsible and initially closed.
-- Critical data-date/freshness warnings remain visible outside both sections.
+- Exact section headers are ELI5, Simple and Technical, in that order.
+- Add the child picture story without replacing the existing Simple content.
+- Complete Technical is independently collapsible and initially closed.
+- Critical data-date/freshness warnings remain visible outside all sections.
 - Eight or more useful labelled diagrams explain distinct decisions/concepts.
 - Already-held units and cost are distinct from cash-start research capital.
 - Conditional keep/trim/sell/add guidance includes uncertainty and missing inputs.
@@ -56,6 +58,13 @@ the user's holdings, reports, screenshots or downloaded observations.
   uses the same identities through the existing synchronizer.
 
 ## Completion log
+- 2026-12-03: User clarified that the child explanation is an additional reading
+  level, not a replacement for Simple, and specified ELI5 / Simple / Technical.
+  Added ten jargon-free child pictures, restored the previous Simple body and
+  complete Technical evidence unchanged except for the requested headers.
+  Actual Chromium checks cover exact names, three independent keyboard/mouse
+  disclosures, preserved content, local images and narrow-screen layout.
+  This does not establish human comprehension or acceptance.
 - 2026-12-03: User requests ELI5-first collapsible visual reports, separate
   detailed English, and a published reusable skill in both repositories.
 - 2026-12-03: Published both generic workflows with independent exact-blob

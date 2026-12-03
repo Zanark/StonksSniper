@@ -1,6 +1,6 @@
 ---
 name: stonks-sniper-report
-description: Use Stonks Sniper to explain an existing Indian-stock or ETF holding with an ELI5-first, diagram-rich HTML report and a separately collapsed detailed English report. Give evidence-based conditional hold, trim, sell and add guidance for already-invested capital; distinguish actual holdings, cash-start backtests and hypothetical scenarios. No broker orders or guaranteed forecasts.
+description: Use Stonks Sniper to explain an existing Indian-stock or ETF holding with three independently collapsible sections named ELI5, Simple and Technical. Add a jargon-free child picture story without replacing the existing simple explanation or complete technical evidence. Give conditional guidance for already-invested capital; no broker orders or guaranteed forecasts.
 ---
 
 # Stonks Sniper: explain my holding
@@ -14,12 +14,28 @@ Deliver a private, offline-readable HTML report that answers:
 3. What should I consider doing with the money already invested?
 4. What would make that recommendation change, and what remains unknown?
 
-Lead with very simple English and many useful pictures, not a jargon wall or
-only a performance table. ELI5 describes reading difficulty, not the user's age.
-Be respectful. Explain "sell some" before "trim", "biggest fall from a high"
-before "drawdown", and "a line smoothing recent prices" before "EMA".
+**The front section must contain NO market jargon, even with definitions.**
+The user explicitly rejected an acronym glossary as an explanation for a
+five-year-old. ELI5 is a separate picture story, not a shorter technical report.
+The three section headers must be exactly **ELI5**, **Simple**, **Technical**,
+in that order. Add ELI5 without rewriting or removing an existing Simple
+section. Preserve that section's diagrams, definitions and explanations;
+rename its header to Simple. Retain the full detailed report under Technical.
+Use short sentences and familiar coins, toys, bags and shopping examples.
+Connect each made-up story back to the actual money and decision. Be respectful;
+reading difficulty is not the user's age. Do not invent cute stories about the
+user or describe an imaginary toy as the real investment.
 
-**No unexplained jargon, in either reading level.** At first use, expand every
+Do not put EMA, SMA, RSI, ETF, moving averages, trends, indicators, capital,
+exposure, drawdown, backtest, entry/exit, slippage or their definitions in ELI5.
+Nor disguised jargon such as "a smoothed price line" or fast/slow-line lessons.
+Say "money", "buy", "sell", "less money", "pretend game using old prices" and
+"the things you already bought". Avoid percentages, formulas, dense tables and
+long lists of settings in this section. Use actual rupee amounts when useful;
+teach one small idea per picture. Toy coins are illustrations, not scaled units
+or invented market prices. Use no glossary, acronym key or specialist hover text.
+
+**Simple and Technical still explain their technical terms.** At first use, expand every
 acronym and immediately explain what it means and why it matters in this report.
 For example: "EMA (exponential moving average): a smoothed price line giving
 more weight to recent prices"; "SMA (simple moving average): an average giving
@@ -27,8 +43,8 @@ each included closing price equal weight." Expanding letters alone is not enough
 Explain strategy names, basis points, slippage, adjusted prices, ETF, T1,
 unrealised loss, benchmark, holdout and hash when used. Plain-language captions
 must decode diagram/table labels too. Avoid unnecessary specialist vocabulary.
-Also include a visible plain-English word helper in ELI5 and a complete
-alphabetical glossary before the detailed prose. A hover tooltip, external link
+Include a complete alphabetical glossary before the technical prose and retain
+any existing Simple word helper; neither belongs in ELI5. A hover tooltip, external link
 or glossary alone does not replace the first-use explanation.
 
 The report is agent-authored research, not a feature embedded in the EXE.
@@ -110,7 +126,8 @@ affected live decision and say what is needed. A valid interim recommendation is
 not to add based on the presented evidence while reviewing existing exposure;
 it is NOT a guarantee that holding unchanged is safe.
 
-Explain one chosen rule in child-simple language, then its exact definition.
+Keep the exact chosen rule and its explanation in the detailed section.
+The child story can explain the reason for caution without teaching its formula.
 For example, the built-in EMA policy targets long if EMA12 > EMA26, otherwise
 cash. Following a cash state, a newly observed long state can trigger the next
 observed opening. At the first ready bar the state can already be long without
@@ -127,19 +144,24 @@ and uncertain forecast. Show an actual dated decision/fill when available.
 Start from the companion template. Use semantic native HTML:
 
 ```html
+<details id="child" open>
+  <summary>ELI5</summary>
+  <!-- Everyday words, familiar pictures, actual money and small next steps -->
+</details>
 <details id="eli5" open>
-  <summary>Start here: the simple explanation</summary>
-  <!-- ELI5 findings, diagrams and conditional recommendations -->
+  <summary>Simple</summary>
+  <!-- Preserve the existing simple explanation, diagrams and definitions -->
 </details>
 <details id="detailed">
-  <summary>Detailed English: evidence, rules and limitations</summary>
+  <summary>Technical</summary>
   <!-- Full detailed report, not a shortened replacement -->
 </details>
 ```
 
-Both sections must toggle independently with mouse and keyboard. Only ELI5 is
-open initially. Keep title, report date, data cutoff and critical freshness
-warning outside both disclosures so collapsing does not hide them.
+All three sections must toggle independently with mouse and keyboard. ELI5
+opens initially; preserve Simple's existing initial state (open in the
+template). Technical starts closed. Keep title, report date, data cutoff and
+critical freshness warning outside all disclosures so collapsing does not hide them.
 Keep existing detailed text, tables, evidence paths and actual screenshots.
 When updating an existing report, preserve its original in private versioned
 artifacts before restructuring. Never overwrite immutable lab inputs/receipts.
@@ -147,16 +169,16 @@ artifacts before restructuring. Never overwrite immutable lab inputs/receipts.
 Use at least eight distinct, substantive visual explanations where evidence
 permits; do not pad with repeated arrows. Prefer vertical flows and:
 
-1. Money story: invested cost -> dated value -> gain/loss.
-2. Date ladder: requested range -> actual cutoff -> report date.
-3. Signal clock: completed close -> decision -> next real opening -> result.
-4. Indicator analogy: fast/slow smoothed lines; explicitly schematic, not prices.
-5. Strategy comparison: include losers and no-entry outcomes with clear labels.
-6. Risk picture: actual biggest fall from a high, not only ending profit.
-7. Existing-holding choices: keep / sell some / sell all and their conditions.
-8. Add-more gate: available new money + evidence + exposure/risk limits.
-9. Exit/invalidation flow: what changes the plan; no guaranteed fill price.
-10. Next-action checklist: fresh data, missing user choices, then review.
+1. A money bag: what was paid and what the dated picture says it could sell for.
+2. A toy shop: what you paid does not force the next buyer to pay the same.
+3. One toy versus two: buying more puts more money where it can shrink.
+4. Calendar and play coins: trying rules on old days cannot reveal tomorrow.
+5. Four simple paths: include games ending with less and games not buying.
+6. A hill and dip: money can fall badly along the way; label the drawing made-up.
+7. Separate bags/doors: keep, sell some or sell all are choices, not a sequence.
+8. A raised hand: a clear interim answer and why, with no promise of safety.
+9. A calendar with a question: newer prices may change the answer.
+10. Three small steps: check newer numbers, needs and acceptable further loss.
 
 Money recovery and +/- price stress diagrams are useful too, but label them
 arithmetic scenarios with no probabilities, not simulated future paths.
@@ -166,21 +188,28 @@ Never mix adjusted research prices with unadjusted holding units for valuation.
 
 Use self-contained CSS flows, inline SVG or local assets: no CDN, remote Mermaid
 runtime, trackers, web fonts or image-model requirement. An actual chart needs
-actual observations, dated axes/units and adjustment labels. An analogy must
-say "schematic, not a price chart". Bars need consistent scales/baselines and
+actual observations, dated axes/units and adjustment labels; put that chart in
+the detailed section. For an ELI5 analogy say "A made-up picture, not real
+prices", not "schematic". Bars need consistent scales/baselines and
 negative/zero labels. Do not use colour as the only meaning.
 Provide figure captions, textual equivalents, readable mobile layouts and
 visible keyboard focus. Keep critical warnings and numbers equally honest in
-both reading levels. Simpler wording is not permission to hide risk.
+all three reading levels. Simpler wording is not permission to hide risk.
 
 ## 5. Check and hand off
 
 Check all numbers and dated claims against saved receipts. Verify the default
 disclosure states, independent toggling, keyboard operation, narrow viewport
 layout, diagram labels and local image links in a browser when available.
+Verify the exact three headers and compare the preserved Simple and Technical
+contents with the previous edition; only their requested header names change.
 Static parsing is not proof of visual/browser behaviour; disclose that limit.
-Audit every heading, caption, table, diagram and recommendation for unexplained
-terms; a reader must not need to look up EMA or SMA to understand the conclusion.
+Read ONLY the front section aloud, including captions, SVG titles/descriptions,
+labels and warnings, as though explaining it to a five-year-old. Could it stand
+alone without the glossary or knowing a market word? If not, rewrite it; do not
+repair it by adding a definition. Search for jargon as a regression guard, but
+a clean keyword scan or readability score does not prove child comprehension.
+Audit detailed headings, tables and diagrams for unexplained technical terms.
 Inspect real rendered output before claiming the diagrams are visually reviewed.
 Search for unresolved template tokens and any accidental remote dependency.
 Preserve complete detail and don't re-run a provider merely to change layout.

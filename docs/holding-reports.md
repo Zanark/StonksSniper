@@ -6,24 +6,32 @@ understandable holding review. Its
 [offline HTML template](../.github/skills/stonks-sniper-report/report-template.html)
 is a scaffold, not a completed report or market dataset.
 
-## Two reading levels, one honest answer
+## Three reading levels, one honest answer
 
-The first section is **ELI5: open by default and collapsible**. It uses simple
-English and at least eight meaningful diagrams: money, data dates, signal clock,
-rule analogy, strategy outcomes, risk, existing-holding choices, adding money,
-exit conditions and next steps.
+The three headers are exactly **ELI5**, **Simple**, **Technical**, in that order.
+The first section is **ELI5: open by default and collapsible**. It uses everyday
+English and at least eight meaningful picture stories with coins, toys, bags
+and small next steps. **No market jargon is allowed here, even if defined.**
+No acronym glossary, indicator names, line-smoothing lessons, formulas or
+percentage tables. A reader must understand this section without knowing any
+stock-market words. Explain one small idea per picture; label toy stories as
+made-up and connect them back to actual money and choices.
 
-The second section is **Detailed English: closed by default and independently
+The second section is **Simple**: preserve the existing simple explanation,
+diagrams, word helper and initial open state. Adding ELI5 does not replace it.
+
+The third section is **Technical: closed by default and independently
 collapsible**. It retains the full evidence, tables, actual screenshots, methods,
 costs, failures, sources and limitations. Warnings and the data cutoff also
-remain visible outside both sections. No network service, JavaScript or diagram
+remain visible outside all three sections. No network service, JavaScript or diagram
 CDN is required to read or expand the report.
 
-Every specialist term must be explained in place when first used, including the
+In Simple and Technical, explain every specialist term in place when first used, including the
 labels inside diagrams and tables. Expand an acronym AND explain its meaning:
 EMA is an exponential moving average, a smoothed price line weighting recent
 prices more heavily; SMA is a simple moving average giving each included close
-equal weight. Include a visible ELI5 word helper and a complete detailed glossary.
+equal weight. Keep Technical's complete glossary and Simple's existing word helper,
+but put neither in ELI5.
 Neither hovering nor opening an external search should be necessary to follow.
 
 The agent supplies this report; the desktop EXE has no new automatic report
@@ -51,13 +59,14 @@ explain what must be refreshed before a live decision.
 Example request, with no supplied portfolio data:
 
 > Use stonks-sniper-report to review a holding I will provide. Run the actual
-> Stonks Sniper lab, explain every finding simply with diagrams, preserve the
-> complete detailed report in a collapsed section, and give conditional next
+> Stonks Sniper lab and use the exact headers ELI5, Simple and Technical. Add a
+> child picture story with no market words, preserve the existing Simple content
+> and complete collapsed Technical report, and give conditional next
 > steps for already-invested capital. Do not place orders or publish my data.
 
 Read the skill's five stages before execution. Use private artifact directories,
 preserve immutable observations/results, and keep a version of any report being
-restructured. Validate both disclosure states, images, numbers and a narrow
+restructured. Validate all three independent disclosures, images, numbers and a narrow
 browser layout; distinguish static checks from actual visual review.
 
 ## Distribution and privacy

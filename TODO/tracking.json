@@ -333,7 +333,7 @@
       "issue_number": 28,
       "item_id": "PVTI_lAHOAe2wCs4BrLTxzhOBryI",
       "baseline": {
-        "body_sha256": "f9e5c3393b90aaf30bf5d9b0832537af11909d5865c488bf0a1ab62ddf8350cd",
+        "body_sha256": "707e394c33863e99c98617754642551e279db8fbbe0fe0561e1270fedc6e55fd",
         "title": "SS-28 - ELI5 visual holding reports and reusable agent skill",
         "issue_state": "closed",
         "state_reason": "completed",

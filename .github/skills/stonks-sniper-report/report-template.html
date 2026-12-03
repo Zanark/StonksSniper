@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ASSET}} - simple holding review</title>
+<title>{{ASSET}} - your money story</title>
 <style>
 body{background:#071719;color:#e5efee;font:18px/1.65 "Segoe UI",sans-serif;max-width:1100px;margin:32px auto;padding:0 20px}
 h1,h2,h3{color:#8ac8b1}a{color:#b6dae7}strong{color:#fff}
@@ -11,88 +11,190 @@ details{border:1px solid #456063;border-radius:12px;padding:18px;margin:24px 0}
 summary{cursor:pointer;font-size:1.3rem;font-weight:700;color:#fff}
 summary:focus-visible{outline:3px solid #b6dae7;outline-offset:6px}
 .note{background:#123033;padding:18px;border-left:4px solid #8ac8b1}
-.diagram{margin:28px 0;padding:20px;background:#10292c;border:1px solid #456063;border-radius:10px}
-.diagram figcaption{font-weight:700;color:#b6dae7;margin-bottom:16px}
-.flow{list-style:none;padding:0;margin:0 auto;max-width:650px}
-.flow li{position:relative;text-align:center;padding:14px;border:1px solid #6c9996;border-radius:8px;background:#17383b;margin:0 0 28px}
-.flow li:last-child{margin-bottom:0}
-.flow li:not(:last-child)::after{content:"";position:absolute;bottom:-19px;left:calc(50% - 5px);width:10px;height:10px;border-right:2px solid #b6dae7;border-bottom:2px solid #b6dae7;transform:rotate(45deg)}
-.diagram p{margin:12px 0 0}.loss{color:#ffb4a8}.gain{color:#ace5c5}
+.kid-story{max-width:760px;margin:24px auto}
+.kid-story>p{font-size:21px}
+.story-card{margin:28px 0;padding:24px;background:#f2f4df;color:#193c3b;border:3px solid #8ac8b1;border-radius:20px}
+.story-card figcaption{font-size:24px;font-weight:750;color:#193c3b;line-height:1.3}
+.story-card strong{color:#193c3b}.story-card p,.story-card li{font-size:20px;line-height:1.6}
+.story-card svg{display:block;width:100%;max-width:360px;height:auto;margin:18px auto}
+.story-card .small{font-size:17px}.story-card .choice{border-top:2px dashed #7b9991;padding-top:12px}
+.money-step{padding:10px 14px;margin:12px 0;border:2px solid #6b8c81;border-radius:12px;background:#fffdf3}
+.money-step strong{display:block;font-size:28px}
 table{border-collapse:collapse;width:100%;display:block;overflow-x:auto}
 td,th{border:1px solid #456063;padding:9px;text-align:left}
 img,svg{max-width:100%;height:auto}code{overflow-wrap:anywhere}
-@media(max-width:600px){body{padding:0 12px;font-size:17px}details,.diagram{padding:12px}}
+@media(max-width:600px){body{padding:0 12px;font-size:18px}details{padding:12px}.story-card{padding:16px;margin:24px 0}.story-card figcaption{font-size:23px}}
 </style>
 </head>
 <body>
-<!-- TEMPLATE ONLY. Replace every {{TOKEN}} with verified, HTML-escaped content.
-     No figures below are market observations until populated from evidence.
-     Add more diagrams when they explain something new, not to pad the report. -->
-<h1>{{ASSET}}: your money, explained simply</h1>
-<p>Report: {{REPORT_DATE}}. Last observed session: {{DATA_CUTOFF}}.</p>
-<p class="note">{{VISIBLE_FRESHNESS_AND_RESEARCH_WARNING}}</p>
+<!-- TEMPLATE ONLY. Replace all tokens. Everyday words only in the first
+     section, including supplied tokens and SVG descriptions. Coin drawings
+     illustrate ideas; they do not count rupees or depict actual price paths. -->
+<h1>{{ASSET}}: your money, in pictures</h1>
+<p>Written {{REPORT_DATE}}. The last day with a price in this report is {{DATA_CUTOFF}}.</p>
+<p class="note">{{VISIBLE_FRESHNESS_AND_RESEARCH_WARNING_IN_EVERYDAY_WORDS}}</p>
+<details id="child" open>
+<summary>ELI5</summary>
+<div class="kid-story">
+<h2>Let's take one small step at a time.</h2>
+<p><strong>{{ONE_SENTENCE_ANSWER_IN_EVERYDAY_WORDS}}</strong></p>
+<p>You do not need to learn any special words here.</p>
+
+<figure class="diagram story-card">
+<figcaption>1. Here is your money story.</figcaption>
+<svg viewBox="0 0 320 180" role="img" aria-label="A money bag beside a smaller money bag. The pictures do not count rupees.">
+<g stroke="#254b46" stroke-width="4" stroke-linejoin="round">
+<path d="M56 30 L124 30 L112 59 Q155 88 146 136 Q140 163 90 163 Q40 163 34 136 Q25 88 68 59 Z" fill="#edc66a"/>
+<path d="M66 60 L115 60 M74 32 L82 53 M104 32 L98 53" fill="none"/>
+<circle cx="90" cy="112" r="24" fill="#fff2b0"/>
+<path d="M207 68 L259 68 L249 89 Q281 108 276 140 Q271 163 233 163 Q195 163 191 140 Q185 108 217 89 Z" fill="#e99c86"/>
+<path d="M215 89 L252 89" fill="none"/><circle cx="234" cy="127" r="16" fill="#ffddab"/>
+<path d="M158 110 L178 110 M168 100 L178 110 L168 120" fill="none"/>
+</g></svg>
+<div class="money-step">You paid:<strong>{{AMOUNT_PAID}}</strong></div>
+<div class="money-step">Your picture says it could sell for:<strong>{{PICTURED_VALUE_BEFORE_SELLING_COSTS}}</strong></div>
+<p>{{MONEY_CHANGE_IN_RUPEES}} Buying or selling can cost a little extra.</p>
+<p class="small">These are the numbers in your picture, not a check of today's price. The bags are just drawings.</p>
+</figure>
+
+<figure class="diagram story-card">
+<figcaption>2. Think of a toy car.</figcaption>
+<svg viewBox="0 0 320 180" role="img" aria-label="A toy car between a ten-coin price tag and an eight-coin price tag.">
+<g stroke="#254b46" stroke-width="4" stroke-linejoin="round">
+<path d="M78 100 L105 60 L198 60 L235 100 L269 105 L269 143 L52 143 L52 106 Z" fill="#84c9ba"/>
+<path d="M116 69 L108 100 L209 100 L191 69 Z" fill="#f2f4df"/>
+<circle cx="99" cy="142" r="20" fill="#254b46"/><circle cx="224" cy="142" r="20" fill="#254b46"/>
+<path d="M17 12 L74 12 L85 36 L74 60 L17 60 Z M238 12 L295 12 L306 36 L295 60 L238 60 Z" fill="#edc66a"/>
+</g><g fill="#193c3b" font-size="26" text-anchor="middle" font-family="sans-serif"><text x="49" y="46">10</text><text x="270" y="46">8</text></g>
+</svg>
+<p>You buy a toy for <strong>10 coins</strong>.</p>
+<p>Later, another child offers only <strong>8 coins</strong>.</p>
+<p>Wanting your 10 coins back does not make them offer 10.</p>
+<p>The same goes for what you bought. Your old buying price cannot make the next price go up.</p>
+<p class="small">This is a made-up toy story. The 10 and 8 are not your real money.</p>
+</figure>
+
+<figure class="diagram story-card">
+<figcaption>3. Buying more does not fix the first toy.</figcaption>
+<svg viewBox="0 0 320 180" role="img" aria-label="One toy block in one basket and two toy blocks in another basket.">
+<g stroke="#254b46" stroke-width="4" stroke-linejoin="round">
+<path d="M21 88 L127 88 L114 159 L34 159 Z M174 88 L300 88 L286 159 L188 159 Z" fill="#edc66a"/>
+<path d="M38 86 Q74 15 110 86 M192 86 Q237 15 281 86" fill="none"/>
+<rect x="54" y="62" width="38" height="45" rx="4" fill="#84c9ba"/>
+<rect x="196" y="62" width="38" height="45" rx="4" fill="#84c9ba"/><rect x="244" y="62" width="38" height="45" rx="4" fill="#e99c86"/>
+</g></svg>
+<p>If you buy a second toy, you have spent more money.</p>
+<p>The first toy can still be worth less.</p>
+<p><strong>Buying more of what you own puts more money where it can shrink.</strong></p>
+<p class="small">Another made-up toy picture, not a picture of the thing you bought.</p>
+</figure>
+
+<figure class="diagram story-card">
+<figcaption>4. We played "let's pretend" with old days.</figcaption>
+<svg viewBox="0 0 320 180" role="img" aria-label="An old calendar, a pencil, and play coins.">
+<g stroke="#254b46" stroke-width="4" stroke-linejoin="round">
+<rect x="25" y="25" width="145" height="133" rx="12" fill="#fffdf3"/><path d="M25 66 L170 66" fill="none"/>
+<path d="M56 12 L56 42 M135 12 L135 42" stroke-linecap="round"/>
+<path d="M50 88 L70 88 M95 88 L115 88 M50 119 L70 119 M95 119 L115 119" fill="none"/>
+<path d="M176 139 L217 40 L236 49 L195 148 L176 157 Z" fill="#e99c86"/>
+<ellipse cx="269" cy="141" rx="25" ry="12" fill="#edc66a"/><ellipse cx="269" cy="125" rx="25" ry="12" fill="#edc66a"/><ellipse cx="269" cy="109" rx="25" ry="12" fill="#edc66a"/>
+</g></svg>
+<p>We used real old prices.</p>
+<p>We tried four different sets of buy-and-sell rules with pretend money.</p>
+<p>We did <strong>not</strong> buy or sell your things.</p>
+<p>Playing through yesterday cannot tell us what tomorrow will do.</p>
+</figure>
+
+<figure class="diagram story-card">
+<figcaption>5. Here is what those games showed.</figcaption>
+<svg viewBox="0 0 320 200" role="img" aria-label="Four separate paths, one for each pretend game. This is not a drawing of real prices.">
+<g stroke="#254b46" stroke-width="4" fill="none" stroke-linecap="round">
+<path d="M55 25 Q32 80 65 116 L55 163 M125 25 Q148 76 117 112 L125 163 M195 25 Q168 83 202 118 L195 163 M265 25 Q287 72 256 115 L265 163"/>
+</g><g fill="#edc66a" stroke="#254b46" stroke-width="3"><circle cx="55" cy="25" r="13"/><circle cx="125" cy="25" r="13"/><circle cx="195" cy="25" r="13"/><circle cx="265" cy="25" r="13"/></g>
+<g fill="#193c3b" font-size="23" text-anchor="middle" font-family="sans-serif"><text x="55" y="193">1</text><text x="125" y="193">2</text><text x="195" y="193">3</text><text x="265" y="193">4</text></g>
+</svg>
+<p>{{ALL_FOUR_GAMES_IN_EVERYDAY_WORDS}}</p>
+<p>{{RECENT_GAMES_IN_EVERYDAY_WORDS}}</p>
+<p><strong>Those games started with pretend money, not the things you already own.</strong> They did not change what you own or what it is worth.</p>
+<p class="small">The paths are made-up pictures, not real prices. The full rules and numbers are in the longer explanation below.</p>
+</figure>
+
+<figure class="diagram story-card">
+<figcaption>6. The ride can go down a long way.</figcaption>
+<svg viewBox="0 0 320 190" role="img" aria-label="A cart travels over a hill into a deep dip. This is a made-up picture, not real prices.">
+<path d="M18 146 Q56 151 81 53 Q109 -8 146 100 Q180 220 222 120 Q264 24 303 68" stroke="#254b46" stroke-width="6" fill="none"/>
+<g transform="translate(69 26) rotate(-13)" stroke="#254b46" stroke-width="3"><path d="M0 0 L40 0 L34 24 L6 24 Z" fill="#e99c86"/><circle cx="10" cy="29" r="5" fill="#254b46"/><circle cx="30" cy="29" r="5" fill="#254b46"/></g>
+<path d="M160 65 L160 133 M150 119 L160 133 L170 119" stroke="#a64732" stroke-width="4" fill="none"/>
+</svg>
+<p>{{WHAT_COULD_HURT_IN_EVERYDAY_WORDS}}</p>
+<p>If it drops, it does not have to bounce back when you want it to.</p>
+<p class="small">This is a made-up picture, not real prices.</p>
+</figure>
+
+<figure class="diagram story-card">
+<figcaption>7. You have three different choices.</figcaption>
+<svg viewBox="0 0 320 170" role="img" aria-label="A bag and three separate doors: three choices, not three steps to follow.">
+<g stroke="#254b46" stroke-width="4" stroke-linejoin="round">
+<path d="M135 10 L185 10 L178 31 Q207 52 197 80 L123 80 Q113 52 142 31 Z" fill="#edc66a"/>
+<path d="M160 88 L160 105 M55 115 L55 105 L265 105 L265 115" fill="none"/>
+<rect x="30" y="115" width="50" height="50" rx="4" fill="#84c9ba"/><rect x="135" y="115" width="50" height="50" rx="4" fill="#eac77a"/><rect x="240" y="115" width="50" height="50" rx="4" fill="#e99c86"/>
+</g></svg>
+<p class="choice"><strong>Keep what you bought.</strong> You still own it. Its price can go up or down.</p>
+<p class="choice"><strong>Sell some.</strong> You keep fewer pieces. Less money depends on what happens to their price.</p>
+<p class="choice"><strong>Sell all.</strong> You no longer own it. You get what someone pays then, not automatically what you once spent.</p>
+<p>These are choices. You do not have to do all three.</p>
+</figure>
+
+<figure class="diagram story-card">
+<figcaption>8. My answer for now: pause before buying more.</figcaption>
+<svg viewBox="0 0 320 180" role="img" aria-label="An open hand asks us to pause before adding more money.">
+<path d="M105 150 L80 101 Q74 85 87 81 Q96 79 110 98 L110 45 Q110 28 123 31 L127 83 L127 27 Q128 11 141 17 L145 82 L146 23 Q151 7 162 19 L163 83 L171 39 Q178 26 188 38 L182 104 Q210 75 218 91 Q223 98 210 116 L190 148 Q178 171 142 170 Z" fill="#edc66a" stroke="#254b46" stroke-width="4" stroke-linejoin="round"/>
+</svg>
+<p><strong>Do not buy more just to try to get the old money back.</strong></p>
+<p>{{WHY_PAUSE_IN_EVERYDAY_WORDS}}</p>
+<p>Doing nothing is not magic either. What you already own can fall further.</p>
+</figure>
+
+<figure class="diagram story-card">
+<figcaption>9. What could change the answer?</figcaption>
+<svg viewBox="0 0 320 180" role="img" aria-label="A calendar and a large question mark: a new day brings a new question, not a promise.">
+<g stroke="#254b46" stroke-width="4"><rect x="30" y="30" width="150" height="130" rx="12" fill="#fffdf3"/><path d="M30 70 L180 70 M60 15 L60 45 M145 15 L145 45" fill="none" stroke-linecap="round"/></g>
+<text x="105" y="140" fill="#193c3b" font-size="60" font-family="sans-serif" text-anchor="middle">?</text>
+<path d="M210 50 Q257 10 279 48 Q298 82 259 99 L259 118" fill="none" stroke="#254b46" stroke-width="13" stroke-linecap="round"/><circle cx="259" cy="145" r="8" fill="#254b46"/>
+</svg>
+<p>Newer prices may change the answer.</p>
+<p>I would try the same games again with newer numbers before talking about buying more.</p>
+<p>A few better days still would not promise that your money will come back.</p>
+</figure>
+
+<figure class="diagram story-card">
+<figcaption>10. Three small things to do next.</figcaption>
+<svg viewBox="0 0 320 180" role="img" aria-label="Three large stepping stones, one after another.">
+<g fill="#84c9ba" stroke="#254b46" stroke-width="4"><ellipse cx="75" cy="140" rx="47" ry="28"/><ellipse cx="160" cy="91" rx="47" ry="28"/><ellipse cx="245" cy="42" rx="47" ry="28"/></g>
+<g fill="#193c3b" font-size="30" text-anchor="middle" font-family="sans-serif"><text x="75" y="151">1</text><text x="160" y="102">2</text><text x="245" y="53">3</text></g>
+</svg>
+<ol>
+<li>Check a newer price. These old numbers are not today's price.</li>
+<li>Decide when you need this money back.</li>
+<li>Decide how much more money you could bear to lose.</li>
+</ol>
+<p>Those answers help us choose whether to keep it, sell some, or sell all.</p>
+<p>I do not know enough about your needs to pick how much to sell.</p>
+</figure>
+<p><strong>I cannot promise what happens next.</strong> I have not bought or sold anything for you. I am not watching prices for you.</p>
+</div>
+</details>
 <details id="eli5" open>
-<summary>Start here: the simple explanation</summary>
-<h2>The short answer</h2>
-<p>{{PREFERRED_CONDITIONAL_ACTION_AND_REASON}}</p>
-<h3>Words made simple</h3>
-<dl>
-<dt>EMA (exponential moving average)</dt><dd>A smoothed price line giving more
-weight to recent prices. It helps this rule follow direction, not predict a bottom.</dd>
-<dt>SMA (simple moving average)</dt><dd>Add the selected closing prices and divide
-by their count. Each included day gets the same weight.</dd>
-{{OTHER_TERMS_EXPLAINED_AT_FIRST_USE_AND_HERE}}
-</dl>
-<figure class="diagram">
-<figcaption>1. Your money story - dated holding arithmetic, not a backtest</figcaption>
-<ol class="flow"><li>{{INVESTED_COST}}</li><li>{{DATED_HOLDING_VALUE}}</li><li>{{GAIN_OR_LOSS_AND_RECOVERY}}</li></ol>
-</figure>
-<figure class="diagram">
-<figcaption>2. How old is the evidence?</figcaption>
-<ol class="flow"><li>{{REQUESTED_DATES}}</li><li>{{ACTUAL_LAST_OBSERVATION_AND_GAPS}}</li><li>{{REPORT_DATE_AND_WHAT_IS_NOT_LIVE}}</li></ol>
-</figure>
-<figure class="diagram">
-<figcaption>3. The simulation's clock</figcaption>
-<ol class="flow"><li>Finish observing a completed day's prices</li><li>Calculate the rule without tomorrow's prices</li><li>Fill a change at the next actual observed opening, with costs</li><li>Count both cash and unsold units when measuring value</li></ol>
-</figure>
-<figure class="diagram">
-<figcaption>4. What the rule means - schematic, not a price chart</figcaption>
-<ol class="flow"><li>{{PLAIN_LANGUAGE_INDICATOR_ANALOGY}}</li><li>{{EXACT_ENTRY_STATE}}</li><li>{{EXACT_EXIT_STATE_AND_FAILURE_CASE}}</li></ol>
-</figure>
-<figure class="diagram">
-<figcaption>5. What all the tested ideas did</figcaption>
-<ol class="flow"><li>{{WINNING_AND_LOSING_RESULTS}}</li><li>{{NO_TRADE_AND_OPEN_HOLDING_RESULTS}}</li><li>{{BENCHMARK_AND_COMPARISON_LIMITS}}</li></ol>
-</figure>
-<figure class="diagram">
-<figcaption>6. The scary part between the start and finish</figcaption>
-<ol class="flow"><li>{{ACTUAL_DRAWDOWN}}</li><li>{{ENDING_PROFIT_IS_NOT_LOW_RISK}}</li><li>{{POSSIBLE_GAPS_AND_UNMODELLED_COSTS}}</li></ol>
-</figure>
-<figure class="diagram">
-<figcaption>7. The money already invested</figcaption>
-<ol class="flow"><li>Keep: {{KEEP_CONDITION}}</li><li>Sell some: {{REDUCE_EXPOSURE_CONDITION}}</li><li>Sell all: {{EXIT_THESIS_OR_RISK_CONDITION}}</li></ol>
-<p>These are choices, not a sequence of orders. {{MISSING_PERSONAL_INPUTS}}</p>
-</figure>
-<figure class="diagram">
-<figcaption>8. Before adding any more money</figcaption>
-<ol class="flow"><li>{{AVAILABLE_NEW_CASH_OR_UNKNOWN}}</li><li>{{FRESH_EVIDENCE_ENTRY_CONDITION}}</li><li>{{EXPOSURE_AND_LOSS_BUDGET}}</li><li>{{ADD_OR_WAIT_RECOMMENDATION}}</li></ol>
-</figure>
-<figure class="diagram">
-<figcaption>9. What would change the plan?</figcaption>
-<ol class="flow"><li>{{CONFIRMING_EVIDENCE}}</li><li>{{INVALIDATING_EVIDENCE}}</li><li>{{REVIEW_TIMING_AND_NO_AUTOMATIC_ALERT}}</li></ol>
-</figure>
-<figure class="diagram">
-<figcaption>10. Your next small steps</figcaption>
-<ol class="flow"><li>{{FIRST_ACTION}}</li><li>{{SECOND_ACTION}}</li><li>{{THIRD_ACTION}}</li></ol>
-</figure>
-<p class="note">{{UNCERTAINTY_AND_NO_REAL_ORDER_STATEMENT}}</p>
+<summary>Simple</summary>
+<!-- Keep an existing simple section unchanged, including its diagrams and
+     definitions. Adding the child story must not replace that section. -->
+{{COMPLETE_SIMPLE_EXPLANATION_WITH_ITS_EXISTING_DIAGRAMS_AND_DEFINITIONS}}
 </details>
 <details id="detailed">
-<summary>Detailed English: evidence, rules and limitations</summary>
-<h2>Complete plain-English word helper</h2>
+<summary>Technical</summary>
+<h2>Words used in the longer explanation</h2>
 {{ALPHABETICAL_GLOSSARY_OF_EVERY_SPECIALIST_TERM_USED}}
-<!-- Paste the entire existing report body here, not another HTML document.
-     Retain tables, snapshots, receipt paths, assumptions and caveats.
-     Resolve local image paths relative to the final report location. -->
+<!-- Preserve the complete existing report body, local images and evidence. -->
 {{COMPLETE_DETAILED_REPORT_BODY}}
 </details>
 </body>
